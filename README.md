@@ -6,13 +6,30 @@ Durante a graduação participei do PET-TEC, do Vestibulinho, do NAPNE e de hack
 
 ## 🚀 Projetos em destaque
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| 🎟️ **[Minha Rifa](https://github.com/oliveira4labs/minha-rifa)** · [acessar](https://minharifa.victorlabs.cloud) | Rifas online: divulgação pelo WhatsApp, pagamento por PIX e sorteio com um clique. Desenvolvido em parceria. | TypeScript |
-| 💪 **[Treino](https://github.com/naah16/treino)** · [acessar](https://naah16.github.io/treino/) | App instalável (PWA) para academia: registro de cargas, progressão, cronômetro de descanso e gráficos de evolução. Funciona offline. | HTML · JavaScript · PWA |
-| 📅 **Agendador** *(em desenvolvimento, repositório privado)* | Plataforma de agendamento online white-label para salões, clínicas e barbearias, com painel por papel (plataforma, dono e funcionário). | Next.js · TypeScript · Prisma · PostgreSQL · Docker |
-| 🎓 **[TCC – React](https://github.com/naah16/project-tcc-react)** · [acessar](https://project-tcc-react.vercel.app/home) | Trabalho de conclusão de curso: a mesma aplicação feita em React e em [Angular](https://github.com/naah16/project-tcc-angular), com [back-end próprio](https://github.com/naah16/backend-tcc), para comparar os dois frameworks. | React · Angular · Node.js |
-| 🎤 **[Reconhecimento de voz](https://github.com/naah16/reconhecimento-voz)** · [jogar](https://jogo-reconhecimento-voz-gamma.vercel.app) | Jogo de adivinhar um número falando, com a Web Speech API. | JavaScript |
+### 🎟️ [Minha Rifa](https://github.com/oliveira4labs/minha-rifa) · [acessar](https://minharifa.victorlabs.cloud)
+Rifas online: divulgação pelo WhatsApp, pagamento por PIX e sorteio com um clique. Desenvolvido em parceria.
+
+**Stack:** `TypeScript`
+
+### 💪 [Treino](https://github.com/naah16/treino) · [acessar](https://naah16.github.io/treino/)
+App instalável (PWA) para academia: registro de cargas, progressão, cronômetro de descanso e gráficos de evolução. Funciona offline.
+
+**Stack:** `HTML` · `JavaScript` · `PWA`
+
+### 📅 Agendador *(em desenvolvimento, repositório privado)*
+Plataforma de agendamento online white-label para salões, clínicas e barbearias, com painel por papel (plataforma, dono e funcionário).
+
+**Stack:** `Next.js` · `TypeScript` · `Prisma` · `PostgreSQL` · `Docker`
+
+### 🎓 [TCC – React](https://github.com/naah16/project-tcc-react) · [acessar](https://project-tcc-react.vercel.app/home)
+Trabalho de conclusão de curso: a mesma aplicação feita em React e em [Angular](https://github.com/naah16/project-tcc-angular), com [back-end próprio](https://github.com/naah16/backend-tcc), para comparar os dois frameworks.
+
+**Stack:** `React` · `Angular` · `Node.js`
+
+### 🎤 [Reconhecimento de voz](https://github.com/naah16/reconhecimento-voz) · [jogar](https://jogo-reconhecimento-voz-gamma.vercel.app)
+Jogo de adivinhar um número falando, com a Web Speech API.
+
+**Stack:** `JavaScript`
 
 ## 🛠 Tecnologias
 
